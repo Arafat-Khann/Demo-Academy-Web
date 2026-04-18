@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A1628" />
+      <stop offset="100%" stop-color="#142C50" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="400" height="400" rx="30" fill="url(#bgGrad)" />
+  <!-- Abstract Book/Laptop shape -->
+  <path d="M 80 280 L 320 280 L 350 320 L 50 320 Z" fill="#F5A623" />
+  <path d="M 80 280 L 200 150 L 320 280" fill="none" stroke="#F5A623" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Abstract Student/Person -->
+  <circle cx="200" cy="180" r="40" fill="#FFFFFF" />
+  <path d="M 120 280 C 120 230 160 210 200 210 C 240 210 280 230 280 280" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" />
+  <!-- Sparkles -->
+  <circle cx="100" cy="100" r="10" fill="#F5A623" filter="url(#glow)"/>
+  <circle cx="300" cy="120" r="7" fill="#F5A623" filter="url(#glow)"/>
+  <circle cx="250" cy="80" r="5" fill="#FFFFFF" filter="url(#glow)"/>
+</svg>
